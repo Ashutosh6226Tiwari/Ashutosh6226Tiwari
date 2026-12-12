@@ -12,11 +12,13 @@ on:
 
 jobs:
   build:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     name: generate-github-profile-summary-cards
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -24,20 +26,26 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
 
       - name: Set up Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '20'
+
+      - name: Generate Streak Stats
+        run: node scripts/generate-streak-stats.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
 
       - name: Generate Activity Graph
         run: node scripts/generate-activity-graph.js
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit Activity Graph
+      - name: Commit Generated Metrics
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output/radical/2-activity-graph.svg
-          git commit -m "Update activity graph" || echo "No changes to commit"
+          git add metrics/streak-stats.svg metrics/activity-graph.svg
+          git diff --staged --quiet || git commit -m "Update GitHub metrics"
           git push

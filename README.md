@@ -38,20 +38,19 @@
 ### 📊 GitHub Metrics
 
 <p>
-<!-- GitHub Streak Stats (Highly Reliable) -->
-<img src="https://demolab.com" height="195" alt="GitHub Streak">
-&nbsp;
-<!-- GitHub Profile Summary (Generated natively via Action) -->
-<img src="./profile-summary-card-output/radical/0-profile-details.svg" alt="GitHub Profile Details">
+<img src="./profile-summary-card-output/radical/0-profile-details.svg" width="700" alt="GitHub Profile Details">
 </p>
 
 <p>
-<img src="./profile-summary-card-output/radical/1-repos-per-language.svg" alt="Top Languages">
+<img src="./metrics/streak-stats.svg" width="700" alt="GitHub Streak">
+</p>
+
+<p>
+<img src="./profile-summary-card-output/radical/3-stats.svg" width="346" alt="GitHub Stats">
+<img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="346" alt="Top Languages">
 </p>
 
 <br/>
-
-
 
 ### 🐍 Contribution Graph
 
@@ -68,7 +67,7 @@
 ### 📈 Activity Overview
 
 <p>
-<img src="./profile-summary-card-output/radical/2-activity-graph.svg" width="100%" alt="GitHub Activity Graph">
+<img src="./metrics/activity-graph.svg" width="100%" alt="GitHub Activity Graph">
 </p>
 
 <br/>
