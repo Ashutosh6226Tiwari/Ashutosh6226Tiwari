@@ -39,7 +39,7 @@
 
 <p>
 <!-- GitHub Streak Stats (Highly Reliable) -->
-<img src="https://streak-stats.demolab.com/?user=Ashutosh6226Tiwari&theme=dark&background=09090b&border=27272a&ring=a855f7&fire=a855f7&currStreakNum=ffffff&sideNums=a1a1aa&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=a1a1aa" height="195" alt="GitHub Streak">
+<img src="https://demolab.com" height="195" alt="GitHub Streak">
 &nbsp;
 <!-- GitHub Profile Summary (Generated natively via Action) -->
 <img src="./profile-summary-card-output/radical/0-profile-details.svg" alt="GitHub Profile Details">
@@ -50,6 +50,7 @@
 </p>
 
 <br/>
+
 
 ### 🐍 Contribution Graph
 
